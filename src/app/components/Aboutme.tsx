@@ -8,13 +8,13 @@ export default function Aboutme() {
             <div className="flex flex-col items-left md:w-full lg:w-10/12 xl:w-6/12 2xl:w-[1280px]">
                 <p className="text-lg">Hello I'm</p>
                 <h1 className="font-lato font-bold italic text-3xl lg:text-5xl">Theerat Punyasit</h1>
-                <p>Full Stack Web Developer and UX/UI Designer</p>
+                <p>Salesman & Web Developer!</p>
                 <div className="
                     bg-gradient-to-l from-primary to-[#e6e6e6]
                     border-t-[1px] border-t-black border-l-[1px] border-l-black border-b-[1px] border-b-white border-r-[1px] border-r-white mt-3 px-2 py-2 md:py-1 lg:py-5 flex items-center text-center">
                     <p className="text-[#212121] text-left text-sm">
                         I am a{" "}
-                        <ReactTyped strings={["person", "highly motivated person with good communication skills. Experienced in doing family’s e-commerce business since young."]} 
+                        <ReactTyped strings={["builder", "hands-on builder who’s helped scale digital commerce platforms—starting with my family’s e-commerce shop, where I picked up strong commercial instincts and real customer insight. These days I love improving online performance through product design, payment flows, and conversion-focused tweaks."]} 
                         typeSpeed={70}
                         backSpeed={40}
                         />

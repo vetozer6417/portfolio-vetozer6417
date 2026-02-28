@@ -8,7 +8,7 @@ export default function Header() {
                 flex flex-row items-center justify-center
                 text-[10px] sm:text-sm
             ">
-                <p className="text-white">MY RECENT PROJECT - <a href='https://www.kasalongrice.com' className="hover:underline" target="_blank" rel="noopener noreferrer">WWW.KASALONGRICE.COM</a></p>
+                <p className="text-white">MY RECENT PROJECT - <a href='https://clubism.app' className="hover:underline" target="_blank" rel="noopener noreferrer">WWW.CLUBISM.APP ⚠️</a></p>
             </div>
             <div className="flex flex-row mx-3 items-center justify-between py-1 md:py-0">
                 <Link href='/myprojects'>

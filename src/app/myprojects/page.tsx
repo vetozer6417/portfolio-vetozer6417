@@ -8,19 +8,20 @@ import Carousel from "../components/Carousel";
 function page() {
     const projectLists = [
         {
-            name: 'Charoen Pokphand Group (CP Group)',
-            description: 'Completed a summer internship during my freshman year as a full-stack developer in the Risk Management Office. My responsibilities included UX/UI design, coded frontend part, and automated end-to-end testing.',
-            techStack: ['ReactJS', 'Figma', 'Playwright']
+            name: 'Clubism.app',
+            description: 'Built and scaled a LINE-based reservation platform serving 8,000+ users and 10,000+ bookings. Replaced manual chat-based reservations with a self-service booking and payment system. Digitized nightclub operations with real-time reporting and transaction transparency.',
+            website: 'https://clubism.app'
         },
         {
-            name: 'ซองดี (Zongggd) E-Commerce Website',
-            description: 'Worked directly with customers to understand their needs and designed/developed a print-on-demand e-commerce website. Integrated the Paysolution payment gateway. Deployed the platform on DigitalOcean and AWS. leveraging services like Amplify, Cognito, CloudFront, and S3.',
-            techStack: ['Next.js', 'Nest.js', 'AWS', 'DigitalOcean', 'Paysolution']
+            name: 'Zongggd | ซองดี',
+            description: 'Transformed manual order intake into a centralized one-stop-service website. Designed and developed a structured ordering platform for customers to upload artwork, configure specifications, and place orders 24/7 globally. Integrated Paysolution payment gateway and implemented SEO improvements.',
+            techStack: ['Next.js', 'Nest.js', 'AWS', 'Paysolution'],
+            website: 'https://www.zongggd.com/'
         },
         {
             name: 'Kasalong Premium Thai Rice',
-            description: 'Me and my co-worker have built this website using WordPress for MS HERITAGE GROUP CO., LTD, with responsive and multi-language web design .',
-            techStack: ['Figma', 'Wordpress', 'Polylang Plugin', 'Elementor Plugin', 'Google Analytics', 'Semrush'],
+            description: 'Me and my co-worker have built this website using WordPress for MS HERITAGE GROUP CO., LTD, with responsive and multi-language web design.',
+            techStack: ['Figma', 'Wordpress', 'Elementor', 'Google Analytics', 'Semrush'],
             website: 'https://www.kasalongrice.com'
         },
     ]
@@ -56,10 +57,12 @@ function page() {
                                 <p className="text-zinc-600 text-sm mt-2 tracking-tight">
                                     {description}
                                 </p>
-                                <p className="text-zinc-600 text-sm mt-2">
-                                    <span className="font-medium text-[#04008a]">Tech Stack: </span>
-                                    {techStack.join(' | ')}
-                                </p>
+                                {techStack && techStack.length > 0 && (
+                                    <p className="text-zinc-600 text-sm mt-2">
+                                        <span className="font-medium text-[#04008a]">Tech Stack: </span>
+                                        {techStack.join(' | ')}
+                                    </p>
+                                )}
                                 {website && (
                                     <p className="text-zinc-600 text-sm mt-2">
                                         <a href={website} className="font-medium text-[#04008a] hover:underline" target="_blank" rel="noopener noreferrer">Visit the website</a>

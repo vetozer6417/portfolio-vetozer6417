@@ -1,7 +1,5 @@
 'use client'
 
-import Link from "next/link";
-
 function Button({ width, height, children } : { width: number, height: number, children: React.ReactNode  }) {
     return (
         <button className={`

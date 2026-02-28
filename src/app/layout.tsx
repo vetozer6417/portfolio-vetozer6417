@@ -52,7 +52,7 @@ const firaCode = local({
 
 export const metadata: Metadata = {
   title: "Theerat Punyasit's portfolio as a Full-Stack Developer",
-  description: "I am a highly motivated person with good communication skills. Experienced in doing family’s medium-scale e-commerce business since young. Proficient in English. Can also work remotely & physically, Bangkok based.",
+  description: "Hands-on experience building and scaling digital commerce platforms, with a background in family e-commerce operations that developed strong commercial instincts and customer insight. Focused on improving online performance through product design, payment systems, and conversion-driven strategy.",
   icons: {
     icon: '/favicon.ico'
   }

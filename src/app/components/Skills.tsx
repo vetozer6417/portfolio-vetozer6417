@@ -65,15 +65,18 @@ function Skills() {
                     </div>
                     <div className="flex flex-col divide-y divide-zinc-500 divide-dashed px-2 pt-1 pb-4 gap-y-5">
                         <ul className="text-zinc-700 pl-2 pt-2 text-sm xl:text-base">
-                            <li>Figma</li>
                             <li>AWS</li>
+                            <li>Huawei Cloud</li>
                             <li>Google Cloud</li>
                             <li>DigitalOcean</li>
                             <li>Zapier Automation</li>
                             <li>Wordpress</li>
                             <li>Shopify</li>
+                            <li>Magento</li>
                             <li>Adobe Photoshop</li>
+                            <li>Figma</li>
                             <li>Semrush</li>
+                            <li>ISC2 Cyber Security</li>
                             <li>Meta Business Suite</li>
                         </ul>
                     </div>

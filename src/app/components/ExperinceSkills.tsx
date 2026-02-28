@@ -1,10 +1,6 @@
 'use client'
 import Image from "next/image";
 import Button from "./Button";
-import BrainIcon from 'public/svg/brain.svg'
-import HeartIcon from 'public/svg/heart.svg'
-import BulbIcon from 'public/svg/bulb.svg'
-import CollabIcon from 'public/svg/collab.svg'
 import Link from "next/link";
 
 // ขาด responsive
@@ -33,76 +29,76 @@ function ExperinceSkills() {
                     </div>
                     <div className="flex flex-col divide-y divide-zinc-500 divide-dashed gap-y-4">
                         <div className="p-2">
-                            <h3 className="font-semibold font-lato text-lg italic mt-2">Charoen Pokphand Group (CP Group)</h3>
-                            <p className="text-zinc-600 text-sm mt-2 tracking-tight">Completed a summer internship during my freshman year as a full-stack developer in the Risk Management Office. My responsibilities included UX/UI design, coded frontend part, and automated end-to-end testing.</p>
-                            <p className="text-zinc-600 text-sm mt-2"><span className="font-medium text-[#04008a]">Technologies Used: </span>ReactJS | Figma | Playwright</p>
+                            <h3 className="font-semibold font-lato text-lg italic mt-2">Clubism</h3>
+                            <p className="text-zinc-600 text-sm mt-1"><span className="font-medium text-[#04008a]">Co-Founder & CTO</span> · April 2025 - Present</p>
+                            <p className="text-zinc-600 text-sm mt-2 tracking-tight">Built and scaled a LINE-based reservation platform serving 8,000+ users and 10,000+ bookings. Processed over 1,000,000+ THB in transactions. Replaced manual chat-based reservations with a self-service booking and payment system, reducing response time and staff workload. Digitized nightclub operations, enabling real-time reporting and transaction transparency.</p>
                         </div>
 
                         <div className="p-2">
-                            <h3 className="font-semibold font-lato text-lg italic">Kasalong Premium Thai Rice</h3>
-                            <p className="text-zinc-600 text-sm mt-2 tracking-tight">Me and my co-worker have built this website using WordPress for our client, responsive design, ensuring SSL/TLS security and implementing SEO for improved online presence.</p>
-                            <p className="text-zinc-600 text-sm mt-2"><span className="font-medium text-[#04008a]">Technologies Used: </span>Figma | Wordpress | Semrush | Google Analytics | Polylang | Jetpack</p>
+                            <h3 className="font-semibold font-lato text-lg italic">Primo World</h3>
+                            <p className="text-zinc-600 text-sm mt-1"><span className="font-medium text-[#04008a]">Business Development Intern</span> · June 2025 – July 2025</p>
+                            <p className="text-zinc-600 text-sm mt-2 tracking-tight">Conducted enterprise lead generation and cold outreach. Participated in client meetings, requirement gathering, and product demonstrations. Helped align Enterprise CRM solutions with client operational needs. Translated business problems into structured solution proposals.</p>
                         </div>
 
                         <div className="p-2">
-                            <h3 className="font-semibold font-lato text-lg italic mt-2">888bike</h3>
-                            <p className="text-zinc-600 text-sm mt-2 tracking-tight">Worked part-time in the family e-commerce business as a UX/UI Designer and Social Media Administrator. 
-                            I was responsible for designing website banners and ads, as well as managing advertisements on various social media platforms.</p>
-                            <p className="text-zinc-600 text-sm mt-2"><span className="font-medium text-[#04008a]">Technologies Used: </span>Adobe Photoshop | Adobe Illustrator | Adobe Premiere Pro | Lnwshop | Meta Business Suite</p>
-                        </div> 
+                            <h3 className="font-semibold font-lato text-lg italic mt-2">Charoen Pokphand Group</h3>
+                            <p className="text-zinc-600 text-sm mt-1"><span className="font-medium text-[#04008a]">Full-Stack Developer Intern</span> · May 2024 - July 2024</p>
+                            <p className="text-zinc-600 text-sm mt-2 tracking-tight">Contributed to development of internal systems supporting risk management operations. Improved usability and workflow efficiency of internal tools. Worked across both system logic and user interface development. Implemented automated testing to improve system reliability.</p>
+                        </div>
                     </div>
                     <div className="w-full flex justify-center pt-2 pb-5">
                         <Link href='/myprojects'><Button width={200} height={80}>Discover more</Button></Link>
                     </div>
                 </div>
-                {/* Soft Skills */}
+                {/* Certificates */}
                 <div className="row-start-1 md:row-span-3 md:col-start-2 md:row-start-1 bg-primary p-[2px]">
                     <div className='bg-gradient-to-r from-[#0d2962] to-[#9bc6e4] flex flex-row items-center justify-between'>
-                        <h2 className="text-white ml-3">soft skills</h2>
+                        <h2 className="text-white ml-3">certificates</h2>
                         <Image src='/close-button.png' alt='Close' width={20} height={10} className="mr-1"/>
                     </div>
                     <div className="flex flex-col pt-4 pr-2 gap-y-3 justify-center items-left">
-                        {/* Fast Learner */}
                         <div className="flex flex-row ml-2 gap-5">
-                            <div className="w-1/12 flex items-center justify-center">
-                                <BrainIcon/>
+                            <div className="w-2/12 flex items-start justify-center pt-1">
+                                <Image
+                                    src='/aws-logo.jpg'
+                                    alt="AWS logo placeholder"
+                                    width={80}
+                                    height={80}
+                                />
                             </div>
-                            <div>
-                                <h3 className="font-medium lg:text-sm">Fast Learner</h3>
-                                <p className="text-sm text-zinc-600 md:text-[12px]">Can quickly learn and adapt myself to new technologies and programming languages.</p>
+                            <div className="w-10/12 flex justify-center flex-col">
+                                <h3 className="font-semibold lg:text-sm">AWS Academy Graduate</h3>
+                                <p className="lg:text-sm">Microservices and CI/CD Pipeline Builder</p>
                             </div>
                         </div>
-                        {/* Passionate */}
+
                         <div className="flex flex-row ml-2 gap-5">
-                            <div className="w-1/12 flex items-center justify-center">
-                                <HeartIcon/>
+                            <div className="w-2/12 flex items-start justify-center pt-1">
+                                <Image
+                                    src="/isc2-logo.png"
+                                    alt="ISC2 logo placeholder"
+                                    width={80}
+                                    height={80}
+                                />
                             </div>
-                            <div>
-                                <h3 className="font-medium lg:text-sm">Passionate</h3>
-                                <p className="text-sm text-zinc-600 md:text-[12px]">Love diving into code and obsessed with
-                                every thing e-commerce.</p>
+                            <div className="w-10/12 flex justify-center flex-col">
+                                <h3 className="font-semibold lg:text-sm">ISC2</h3>
+                                <p className="lg:text-sm">Certified in Cybersecurity</p>
                             </div>
                         </div>
-                        {/* Good Cmmu SKills */}
-                        <div className="flex flex-row ml-2 gap-5">
-                            <div className="w-1/12 flex items-center justify-center">
-                                <BulbIcon/>
-                            </div>
-                            <div>
-                                <h3 className="font-medium lg:text-sm">Good Communication Skills</h3>
-                                <p className="text-sm text-zinc-600 md:text-[12px]">Love to communicate and collaborate
-                                with other co-workers.</p>
-                            </div>
-                        </div>
-                        {/* Collaborative */}
+
                         <div className="flex flex-row ml-2 mb-2 gap-5">
-                            <div className="w-1/12 flex items-center justify-center">
-                                <CollabIcon/>
+                            <div className="w-2/12 flex items-start justify-center pt-1">
+                                <Image
+                                    src="/huawei-cloud.png"
+                                    alt="Huawei Cloud logo placeholder"
+                                    width={80}
+                                    height={80}
+                                />
                             </div>
-                            <div>
-                                <h3 className="font-medium lg:text-sm">Collaborative</h3>
-                                <p className="text-sm text-zinc-600 md:text-[12px]">Strong team player, can work effectively 
-                                with others.</p>
+                            <div className="w-10/12 flex justify-center flex-col">
+                                <h3 className="font-semibold lg:text-sm">Huawei Cloud</h3>
+                                <p className="lg:text-sm">HCCDA Tech Essentials</p>
                             </div>
                         </div>
                     </div>

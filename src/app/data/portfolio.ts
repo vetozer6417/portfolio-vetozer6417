@@ -38,9 +38,17 @@ export const profile = {
 
 export const highlights = [
   { value: '7 days', label: 'from CRM prototype to field-ready trial', source: 'Betagro Ventures' },
-  { value: '12-27%', label: 'more accurate price forecast than assuming flat prices', source: 'Betagro Ventures' },
-  { value: '110%', label: 'of the farmer onboarding target reached', source: 'Betagro Ventures' },
-  { value: '27 venues', label: 'run on a product I own from discovery to launch', source: 'Clubism' },
+  { value: '110 farmers', label: 'onboarded in a 30-day ad campaign, against a target of 100', source: 'Betagro Ventures' },
+  {
+    value: '8M+ baht',
+    label: 'in customer deposits processed by our system for venues across Thailand, with no manual checks',
+    source: 'Clubism',
+  },
+  {
+    value: '6,600+ bookings',
+    label: 'in 7 months on a salon platform I pitched and delivered',
+    source: '888developer',
+  },
 ];
 
 export const strengths = [

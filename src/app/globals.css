@@ -1,79 +1,135 @@
-@font-face {
-    font-family: 'Lato';
-    font-style: normal;
-    font-weight: 300;
-    src: local('Lato Light'), url('/fonts/Lato-Light.ttf') format('truetype');
+@import 'tailwindcss';
+
+@theme inline {
+  --font-sans: var(--font-firacode), ui-monospace, monospace;
+  --font-lato: var(--font-lato), ui-sans-serif, system-ui, sans-serif;
 }
 
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 300;
-  src: local('Lato Light Italic'), url('/fonts/Lato-LightItalic.ttf') format('truetype');
+@theme {
+  --color-face: #c0c0c0;
+  --color-greenBg: #1e8080;
+  --color-navy: #000080;
 }
 
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 400;
-  src: local('Lato Regular'), url('/fonts/Lato-Regular.ttf') format('truetype');
+/* Windows 98 parts: bevels, windows, buttons and popups */
+@layer components {
+  .raised,
+  .window,
+  .button,
+  .window-control {
+    background: #c0c0c0;
+    box-shadow:
+      inset -1px -1px #0a0a0a,
+      inset 1px 1px #fff,
+      inset -2px -2px #808080,
+      inset 2px 2px #dfdfdf;
+  }
+
+  .sunken {
+    background: #fff;
+    box-shadow:
+      inset -1px -1px #fff,
+      inset 1px 1px #808080,
+      inset -2px -2px #dfdfdf,
+      inset 2px 2px #0a0a0a;
+  }
+
+  .title-gradient {
+    background: linear-gradient(90deg, #000080, #1084d0);
+  }
+
+  .window {
+    padding: 4px;
+  }
+
+  /* Page text inside a window */
+  .window .sunken {
+    font-family: var(--font-lato), sans-serif;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: #1a1a1a;
+  }
+
+  .window-control {
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 20px;
+  }
+
+  .window-control svg {
+    width: 12px;
+    height: 12px;
+    fill: #000;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 88px;
+    min-height: 36px;
+    padding: 4px 16px;
+    color: #000;
+    font-family: var(--font-firacode), monospace;
+    font-size: 0.875rem;
+    cursor: pointer;
+  }
+
+  .button-large {
+    min-height: 48px;
+    padding-inline: 28px;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .button:active,
+  button.window-control:active {
+    box-shadow:
+      inset -1px -1px #fff,
+      inset 1px 1px #0a0a0a,
+      inset -2px -2px #dfdfdf,
+      inset 2px 2px #808080;
+  }
+
+  .button:focus-visible {
+    outline: 1px dotted #000;
+    outline-offset: -5px;
+  }
+
+  .link {
+    color: #0000d0;
+    text-decoration: underline;
+  }
+
+  .popup {
+    width: min(680px, calc(100vw - 24px));
+    max-height: 85dvh;
+    margin: auto;
+    overflow: hidden;
+  }
+
+  .popup-wide {
+    width: min(1040px, calc(100vw - 24px));
+  }
+
+  .popup::backdrop {
+    background: rgb(0 0 0 / 45%);
+  }
 }
 
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 400;
-  src: local('Lato Italic'), url('/fonts/Lato-Italic.ttf') format('truetype');
+/* Dashed line above every child except the first */
+@utility dashed-dividers {
+  > * + * {
+    border-top: 1px dashed var(--color-zinc-500);
+  }
 }
 
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 700;
-  src: local('Lato Bold'), url('/fonts/Lato-Bold.ttf') format('truetype');
+@utility pixelated {
+  image-rendering: pixelated;
 }
 
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 700;
-  src: local('Lato Bold Italic'), url('/fonts/Lato-BoldItalic.ttf') format('truetype');
-}
-
-@font-face {
-  font-family: 'Fira Code';
-  font-style: normal;
-  font-weight: normal;
-  src: local('Fira Code'), url('/fonts/FiraCode-VariableFont_wght.ttf') format('truetype');
-}
-
-@font-face {
-  font-family: 'Fira Code';
-  font-style: normal;
-  font-weight: bold;
-  src: local('Fira Code Bold'), url('/fonts/FiraCode-VariableFont_wght.ttf') format('truetype');
-}
-
-@font-face {
-  font-family: 'Fira Code';
-  font-style: italic;
-  font-weight: normal;
-  src: local('Fira Code Italic'), url('/fonts/FiraCode-VariableFont_wght.ttf') format('truetype');
-}
-
-@font-face {
-  font-family: 'Fira Code';
-  font-style: italic;
-  font-weight: bold;
-  src: local('Fira Code Bold Italic'), url('/fonts/FiraCode-VariableFont_wght.ttf') format('truetype');
-}
-
-/* Rest of your CSS */
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-* {
-    padding: 0;
-    margin: 0;
+::selection {
+  background: #000080;
+  color: #fff;
 }

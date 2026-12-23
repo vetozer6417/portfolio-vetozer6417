@@ -44,18 +44,17 @@ const lato = local({
 const firaCode = local({
   src: [
     {
-      path: '../../public/fonts/FiraCode-VariableFont_wght.ttf', // Adjust the path to match your font file
+      path: '../../public/fonts/FiraCode-VariableFont_wght.ttf',
     }
   ],
   variable: '--font-firacode'
 });
 
 export const metadata: Metadata = {
-  title: "Theerat Punyasit's portfolio as a Full-Stack Developer",
-  description: "Hands-on experience building and scaling digital commerce platforms, with a background in family e-commerce operations that developed strong commercial instincts and customer insight. Focused on improving online performance through product design, payment systems, and conversion-driven strategy.",
-  icons: {
-    icon: '/favicon.ico'
-  }
+  title: 'Theerat (Que) Punyasit | Business Analyst, Product Owner, Product Development',
+  description:
+    'Portfolio of Theerat (Que) Punyasit: business analysis, product ownership and product development experience at Betagro Ventures, Stream I.T. Consulting and Clubism.',
+  icons: { icon: '/favicon.ico' },
 };
 
 export default function RootLayout({
@@ -64,8 +63,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="bg-primary">
-      <body className={`${firaCode.variable} ${lato.variable} flex flex-col min-h-screen selection:bg-[#04008a] selection:text-white`}>
+    <html lang="en" className={`${firaCode.variable} ${lato.variable} bg-face`}>
+      <body className="flex min-h-screen flex-col font-sans">
         <Header/>
         {children}
         <Analytics/>

@@ -7,9 +7,16 @@ This portfolio website is inspired by Windows 98 User Interface and also from [P
 
 I created this website for personal study of Next.JS and to use it as my portfolio.
 
-I developed this website using Next.Js with TailwindCSS for quickness and easiness.
+All of the text lives in `src/app/data/portfolio.ts`.
 
-Thanks for some of the icons downloaded from [Windows 98 Icon Viewer](https://win98icons.alexmeub.com/) and [pixel-icon-library](https://github.com/hackernoon/pixel-icon-library.git).
+## Run it locally
+
+```bash
+pnpm install
+pnpm dev
+```
+
+Thanks for some of the icons downloaded from [Windows 98 Icon Viewer](https://win98icons.alexmeub.com/), [pixel-icon-library](https://github.com/hackernoon/pixel-icon-library.git) and [React95](https://github.com/React95/React95).
   
   
   

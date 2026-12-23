@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import type { CaseStudy } from '../data/portfolio';
 import Bullets from './Bullets';
 import Window from './Window';
@@ -6,9 +7,12 @@ export default function CaseStudyWindow({ study }: { study: CaseStudy }) {
   return (
     <Window title={study.title} icon={study.icon} className="flex flex-col *:last:flex-1">
       <div className="space-y-4 py-5">
-        <div>
-          <p className="font-bold text-navy">{study.role}</p>
-          <p className="font-sans text-sm text-zinc-600">{study.meta}</p>
+        <div className="flex items-start justify-between gap-4">
+          <div>
+            <p className="font-bold text-navy">{study.role}</p>
+            <p className="font-sans text-sm text-zinc-600">{study.meta}</p>
+          </div>
+          {study.logo && <Image {...study.logo} alt={study.logo.alt} className="shrink-0" />}
         </div>
         <div>
           <h3 className="font-bold">Problem</h3>

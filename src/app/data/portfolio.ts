@@ -1,6 +1,19 @@
 // All of the site's text lives here. Sources: LinkedIn and the 2027 CV.
 // Written for Business Analyst, Product Owner and Product Development applications.
 
+export type Logo = { src: string; alt: string; width: number; height: number };
+
+// Sizes are the display size, picked so the logos look equally heavy side by side.
+const logos = {
+  betagro: { src: '/logos/betagro-ventures.webp', alt: 'Betagro Ventures logo', width: 116, height: 32 },
+  farmsook: { src: '/logos/farmsook.webp', alt: 'Farmsook logo', width: 87, height: 44 },
+  clubism: { src: '/logos/clubism.webp', alt: 'Clubism logo', width: 44, height: 44 },
+  stream: { src: '/logos/stream.webp', alt: 'Stream I.T. Consulting logo', width: 115, height: 20 },
+  primo: { src: '/logos/primo.webp', alt: 'Primo logo', width: 109, height: 36 },
+  cp: { src: '/logos/cp-group.webp', alt: 'Charoen Pokphand Group logo', width: 42, height: 48 },
+  sevenEleven: { src: '/logos/7-eleven.webp', alt: '7-Eleven logo', width: 45, height: 44 },
+} satisfies Record<string, Logo>;
+
 export type Entry = {
   id: string;
   icon: string;
@@ -9,6 +22,8 @@ export type Entry = {
   meta: string;
   summary?: string;
   bullets?: string[];
+  link?: { label: string; href: string };
+  logo?: Logo;
 };
 
 export type CaseStudy = {
@@ -21,6 +36,7 @@ export type CaseStudy = {
   actions: string[];
   result: string;
   link?: { label: string; href: string };
+  logo?: Logo;
 };
 
 export const profile = {
@@ -30,24 +46,24 @@ export const profile = {
   location: 'Bangkok, Thailand',
   languages: 'Thai (Native), English (Professional)',
   summary:
-    'I find where work gets stuck, talk it through with the people involved, and turn it into requirements a team can build, test and launch. I have done this in a corporate venture, enterprise IT consulting and live commercial products. I also studied computer engineering, so I can work closely with developers.',
+    'I find where work gets stuck, talk it through with the people involved, and turn it into requirements a team can build, test and launch. I have done this in four internships and in two businesses of my own, Clubism and 888developer. I also study computer engineering, so I can work closely with developers.',
   email: 'vetozer6417@gmail.com',
   github: 'https://github.com/vetozer6417',
   linkedin: 'https://www.linkedin.com/in/theerat-que-punyasit-074219180',
 };
 
 export const highlights = [
-  { value: '7 days', label: 'from CRM prototype to field-ready trial', source: 'Betagro Ventures' },
-  { value: '110 farmers', label: 'onboarded in a 30-day ad campaign, against a target of 100', source: 'Betagro Ventures' },
+  { value: '7 days', label: 'from CRM prototype to field-ready trial', source: 'Betagro Ventures (internship)' },
+  { value: '110 farmers', label: 'onboarded in a 30-day ad campaign, against a target of 100', source: 'Betagro Ventures (internship)' },
   {
     value: '8M+ baht',
     label: 'in customer deposits processed by our system for venues across Thailand, with no manual checks',
-    source: 'Clubism',
+    source: 'Clubism (co-founder)',
   },
   {
     value: '6,600+ bookings',
     label: 'in 7 months on a salon platform I pitched and delivered',
-    source: '888developer',
+    source: '888developer (founder)',
   },
 ];
 
@@ -73,6 +89,7 @@ export const strengths = [
 export const experience: Entry[] = [
   {
     id: 'betagro',
+    logo: logos.betagro,
     icon: 'chart',
     title: 'Betagro Ventures',
     subtitle: 'Product Development Executive (Co-op Intern), Farmsook by Farmtech',
@@ -89,6 +106,7 @@ export const experience: Entry[] = [
   },
   {
     id: 'clubism',
+    logo: logos.clubism,
     icon: 'star',
     title: 'Clubism',
     subtitle: 'Co-Founder & CTO',
@@ -100,9 +118,11 @@ export const experience: Entry[] = [
       'Stopped fake and duplicate payment slips by replacing manual checks with bank-verified ones.',
       'Grew adoption to 27 venues in 12 provinces and 100,000+ bookings.',
     ],
+    link: { label: 'clubism.app', href: 'https://clubism.app/th' },
   },
   {
     id: 'stream',
+    logo: logos.stream,
     icon: 'notepad',
     title: 'Stream I.T. Consulting',
     subtitle: 'Business Analyst Intern',
@@ -128,6 +148,7 @@ export const experience: Entry[] = [
   },
   {
     id: 'primo',
+    logo: logos.primo,
     icon: 'briefcase',
     title: 'Primo World',
     subtitle: 'Business Development Intern',
@@ -139,6 +160,7 @@ export const experience: Entry[] = [
   },
   {
     id: 'cp',
+    logo: logos.cp,
     icon: 'computer',
     title: 'Charoen Pokphand Group',
     subtitle: 'Frontend Developer Intern, Risk Management',
@@ -153,9 +175,10 @@ export const experience: Entry[] = [
 export const caseStudies: CaseStudy[] = [
   {
     id: 'farmsook-crm',
+    logo: logos.farmsook,
     icon: 'data',
     title: 'Farmsook CRM',
-    role: 'Product Development, Betagro Ventures',
+    role: 'Product Development Intern, Betagro Ventures',
     meta: '2026',
     problem:
       'The field sales team needed one place for customer and partner data, and the standard IT process would have taken 2-3 months.',
@@ -168,9 +191,10 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: 'price-forecast',
+    logo: logos.farmsook,
     icon: 'chart',
     title: 'Pig price forecast',
-    role: 'Product Development, Betagro Ventures',
+    role: 'Product Development Intern, Betagro Ventures',
     meta: '2026',
     problem: 'Sales and BD had to judge credit risk before giving farmers feed on credit, without a view of future prices.',
     actions: [
@@ -182,6 +206,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: 'smart-shelf',
+    logo: logos.sevenEleven,
     icon: 'desk',
     title: 'AI-Smart Shelf Analytics',
     role: 'Project Manager & Frontend Developer, capstone with Gosoft',
@@ -197,6 +222,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: 'clubism-booking',
+    logo: logos.clubism,
     icon: 'star',
     title: 'Clubism self-service booking',
     role: 'Product lead and co-founder',
@@ -208,6 +234,7 @@ export const caseStudies: CaseStudy[] = [
       'Replaced manual slip checks with bank verification.',
     ],
     result: 'Zero double bookings, and about 35% of weekend bookings now arrive while venues are closed.',
+    link: { label: 'clubism.app', href: 'https://clubism.app/th' },
   },
 ];
 
@@ -250,13 +277,13 @@ export const clientProjects: CaseStudy[] = [
     role: 'Dealmaker and project coordinator',
     meta: 'Website, backend and CMS',
     problem:
-      'A Bangkok law firm, established in 1986, needed a website for companies doing business in Thailand and people moving here.',
+      'This Bangkok law firm, established in 1986, had a legacy website that had not changed in about 10 years, so it had little online exposure to companies and people coming to Thailand.',
     actions: [
       'Ran the project from the first deal to handover, coordinating with the firm throughout.',
-      'Built the landing page, backend and content management system (CMS) from scratch with Next.js and a CDN.',
+      'Replaced the legacy site with a new landing page, backend and content management system (CMS), built from scratch with Next.js and a CDN.',
       'Organized a wide range of legal services, with online pre-screening for visas, work permits, trademarks and company set-up.',
     ],
-    result: 'Live in Thai, English and Chinese, with a CMS for the firm to manage its own content.',
+    result: 'Business inquiries from 30+ countries since the new site went live. It runs in Thai, English and Chinese, with a CMS for the firm to manage its own content.',
     link: { label: 'dejudomlaw.com', href: 'https://dejudomlaw.com/' },
   },
 ];
@@ -325,6 +352,12 @@ export const education = [
     meta: 'Aug 2023 - May 2027 (expected)',
     note: 'Second-Class Honours (expected). Coursework completed in 3.5 years.',
     logo: '/chula-logo.webp',
+  },
+  {
+    school: 'Samakkhi Witthayakhom School',
+    detail: 'Secondary school',
+    meta: 'M.1 - M.6 (Grades 7-12)',
+    note: 'Chiang Rai, Thailand',
   },
   {
     school: 'Benson Polytechnic High School',

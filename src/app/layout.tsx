@@ -53,7 +53,7 @@ const firaCode = local({
 export const metadata: Metadata = {
   title: 'Theerat (Que) Punyasit | Business Analyst, Product Owner, Product Development',
   description:
-    'Portfolio of Theerat (Que) Punyasit: business analysis, product ownership and product development experience at Betagro Ventures, Stream I.T. Consulting and Clubism.',
+    'Portfolio of Theerat (Que) Punyasit: business analysis, product ownership and product development, from internships at Betagro Ventures and Stream I.T. Consulting to co-founding Clubism.',
   icons: { icon: '/favicon.ico' },
 };
 

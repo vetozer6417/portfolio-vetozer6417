@@ -1,5 +1,6 @@
 import type { CaseStudy } from '../data/portfolio';
 import Bullets from './Bullets';
+import Stats from './Stats';
 import Window from './Window';
 
 export default function CaseStudyWindow({ study }: { study: CaseStudy }) {
@@ -21,6 +22,7 @@ export default function CaseStudyWindow({ study }: { study: CaseStudy }) {
         <div className="border-l-4 border-navy bg-[#eef1fb] px-3 py-2">
           <h3 className="font-bold">Result</h3>
           <p>{study.result}</p>
+          {study.stats && <Stats items={study.stats} />}
         </div>
         {study.link && (
           <a className="button" href={study.link.href} target="_blank" rel="noopener noreferrer">

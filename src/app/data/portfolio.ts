@@ -1,6 +1,8 @@
 // All of the site's text lives here. Sources: LinkedIn and the 2027 CV.
 // Written for Business Analyst, Product Owner and Product Development applications.
 
+export type Stat = { value: string; label: string };
+
 export type Entry = {
   id: string;
   icon: string;
@@ -8,6 +10,7 @@ export type Entry = {
   subtitle: string;
   meta: string;
   summary?: string;
+  stats?: Stat[];
   bullets?: string[];
 };
 
@@ -20,6 +23,7 @@ export type CaseStudy = {
   problem: string;
   actions: string[];
   result: string;
+  stats?: Stat[];
   link?: { label: string; href: string };
 };
 
@@ -35,6 +39,14 @@ export const profile = {
   github: 'https://github.com/vetozer6417',
   linkedin: 'https://www.linkedin.com/in/theerat-que-punyasit-074219180',
 };
+
+// Keep in sync with the figures published on https://clubism.app/th
+const clubismStats: Stat[] = [
+  { value: '฿8,000,000+', label: 'in deposits processed' },
+  { value: '100,000+', label: 'reservations made' },
+  { value: '35,000+', label: 'users on the platform' },
+  { value: '27 venues', label: 'in 12 provinces' },
+];
 
 export const highlights = [
   { value: '7 days', label: 'from CRM prototype to field-ready trial', source: 'Betagro Ventures' },
@@ -86,11 +98,11 @@ export const experience: Entry[] = [
     subtitle: 'Co-Founder & CTO',
     meta: 'Apr 2025 - Present',
     summary: 'A booking and payment platform for nightlife venues, used through LINE.',
+    stats: clubismStats,
     bullets: [
       'Work directly with venue owners to turn daily operational problems into requirements, features and releases.',
       'Replaced phone-and-chat reservations with 24/7 self-service booking, with zero double bookings. About 35% of weekend bookings now arrive while venues are closed.',
       'Stopped fake and duplicate payment slips by replacing manual checks with bank-verified ones.',
-      'Grew adoption to 27 venues in 12 provinces and 100,000+ bookings.',
     ],
   },
   {
@@ -200,6 +212,7 @@ export const caseStudies: CaseStudy[] = [
       'Replaced manual slip checks with bank verification.',
     ],
     result: 'Zero double bookings, and about 35% of weekend bookings now arrive while venues are closed.',
+    stats: clubismStats,
   },
 ];
 

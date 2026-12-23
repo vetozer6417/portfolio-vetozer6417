@@ -83,7 +83,7 @@ export const experience: Entry[] = [
     id: 'clubism',
     icon: 'star',
     title: 'Clubism',
-    subtitle: 'Co-Founder & CTO, leading product',
+    subtitle: 'Co-Founder & CTO',
     meta: 'Apr 2025 - Present',
     summary: 'A booking and payment platform for nightlife venues, used through LINE.',
     bullets: [
@@ -133,7 +133,7 @@ export const experience: Entry[] = [
     id: 'cp',
     icon: 'computer',
     title: 'Charoen Pokphand Group',
-    subtitle: 'Full-Stack Developer Intern, Risk Management',
+    subtitle: 'Frontend Developer Intern, Risk Management',
     meta: 'May 2024 - Jul 2024',
     bullets: [
       "Built features for the parent company's executive dashboard, used to oversee risk across subsidiaries.",
@@ -240,15 +240,15 @@ export const clientProjects: CaseStudy[] = [
     icon: 'briefcase',
     title: 'Dej-Udom & Associates',
     role: 'Dealmaker and project coordinator',
-    meta: 'Law firm website',
+    meta: 'Website, backend and CMS',
     problem:
       'A Bangkok law firm, established in 1986, needed a website for companies doing business in Thailand and people moving here.',
     actions: [
-      'Ran the project from the first deal to handover.',
-      'Organized a wide range of legal services so clients can find the right one.',
-      'Included online pre-screening for visas, work permits, trademarks and company set-up.',
+      'Ran the project from the first deal to handover, coordinating with the firm throughout.',
+      'Built the landing page, backend and content management system (CMS) from scratch with Next.js and a CDN.',
+      'Organized a wide range of legal services, with online pre-screening for visas, work permits, trademarks and company set-up.',
     ],
-    result: 'Live in Thai, English and Chinese, with a clear way to start an enquiry online.',
+    result: 'Live in Thai, English and Chinese, with a CMS for the firm to manage its own content.',
     link: { label: 'dejudomlaw.com', href: 'https://dejudomlaw.com/' },
   },
 ];
@@ -321,7 +321,7 @@ export const education = [
   {
     school: 'Benson Polytechnic High School',
     detail: 'Exchange student, Youth For Understanding (YFU)',
-    meta: 'Aug 2019 - Apr 2020',
+    meta: 'Apr 2019 - Mar 2020',
     note: 'Portland, Oregon, USA',
   },
 ];

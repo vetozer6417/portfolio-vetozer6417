@@ -255,13 +255,13 @@ export const clientProjects: CaseStudy[] = [
     role: 'Dealmaker and project coordinator',
     meta: 'Website, backend and CMS',
     problem:
-      'A Bangkok law firm, established in 1986, needed a website for companies doing business in Thailand and people moving here.',
+      'A Bangkok law firm, established in 1986, wanted more international exposure, so a credible website was a must. Its existing one ran on legacy code more than 10 years old.',
     actions: [
       'Ran the project from the first deal to handover, coordinating with the firm throughout.',
-      'Built the landing page, backend and content management system (CMS) from scratch with Next.js and a CDN.',
-      'Organized a wide range of legal services, with online pre-screening for visas, work permits, trademarks and company set-up.',
+      'Replaced the legacy site with a new corporate landing page, backend and content management system (CMS), built with Next.js.',
+      'Set up the site for SEO in Thai, English and Chinese to reach clients abroad.',
     ],
-    result: 'Live in Thai, English and Chinese, with a CMS for the firm to manage its own content.',
+    result: 'Visitors from 30+ countries have sent business inquiries through the website form.',
     link: { label: 'dejudomlaw.com', href: 'https://dejudomlaw.com/' },
   },
 ];

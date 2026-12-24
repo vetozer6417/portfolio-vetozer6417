@@ -350,7 +350,7 @@ export const education = [
     school: 'Chulalongkorn University',
     detail: 'B.Eng. Computer Engineering & Digital Technology',
     meta: 'Aug 2023 - May 2027 (expected)',
-    note: 'GPAX 3.32, Second-Class Honours (expected)',
+    note: 'GPAX 3.32, Second-Class Honours',
     logo: '/chula-logo.webp',
   },
   {
